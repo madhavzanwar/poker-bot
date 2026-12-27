@@ -1,0 +1,7 @@
+# render.com: New > Blueprint > pick this repo
+services:
+  - type: web
+    name: blufferfish
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/status
